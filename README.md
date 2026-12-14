@@ -2,24 +2,6 @@
   <img src="./assets/profile-header.svg" alt="Zhou personal workspace / 周州" width="100%" />
 </p>
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-contact.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-contact-light.svg" />
-  <img src="./assets/header-contact.svg" alt="Say hello / 来聊聊" width="100%" />
-</picture>
-
-<p align="center">
-  Have an idea worth talking about? Email me.<br />
-  有想聊的点子或技术交流，欢迎来信。
-</p>
-
-<p align="center">
-  <a href="mailto:java_ht@163.com">
-    <img src="./assets/email-button.svg" alt="Email Zhou at java_ht@163.com / 给周州发邮件" width="520" />
-  </a>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-activity.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-activity-light.svg" />
